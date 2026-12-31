@@ -70,22 +70,22 @@ $movies = $stmt->fetchAll();
 
 <body>
 
-    <h1>Movie Rating App</h1>
+    <h1>players</h1>
 
     <!-- ADD MOVIE FORM -->
 
     <form method="POST">
 
-        <label>Movie name</label>
+        <label>player name</label>
         <input type="text" name="movieName" required>
 
-        <label>Genre</label>
+        <label>city id</label>
         <input type="text" name="genre" required>
 
         <label>User ID</label>
         <input type="number" name="userID" required>
 
-        <label>Rating</label>
+        <label>age</label>
         <input type="number" name="rating"
                min="1" max="10" required>
 
@@ -102,9 +102,9 @@ $movies = $stmt->fetchAll();
     <table border="1">
 
         <tr>
-            <th>Movie ID</th>
-            <th>Movie Name</th>
-            <th>Genre</th>
+            <th>player name</th>
+            <th>city id</th>
+            <th>age</th>
             <th>User ID</th>
             <th>Rating</th>
             <th>Edit</th>
